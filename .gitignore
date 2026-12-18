@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environnements virtuels
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
